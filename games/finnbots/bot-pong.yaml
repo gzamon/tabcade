@@ -1,0 +1,14 @@
+title: Bot Pong
+play_url: https://pong.finnstergram.com/?from=site-tabcade
+page_url: https://finnstergram.com/games/
+description: A paddle duel against a robot called Cam. First to 11 points wins, and the ball speeds up with every rally.
+descriptionPt: Um duelo de raquetes contra um robô chamado Cam. Quem fizer 11 pontos primeiro ganha, e a bola acelera a cada troca.
+genre: arcade
+tags: [paddle, retro, one-player, robots]
+mobile: true
+multiplayer: none
+ai: [code, art]
+ads: false
+purchases: false
+cover: bot-pong.png
+added: 2026-12-28
